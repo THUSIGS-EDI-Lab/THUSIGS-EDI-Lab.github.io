@@ -18,6 +18,26 @@
   mark: nsdi2027
   publisher: 24th USENIX Symposium on Networked Systems Design and Implementation (NSDI 2027)
 - authors:
+  - Wenhao Tang\*
+  - Tianyang Chen\*
+  - Zhejun Cui
+  - Boyuan Ao
+  - Jiayu Chen
+  - Ruize Zhang
+  - Huidong Liu
+  - Tianyue Wu
+  - Yanxi Hu
+  - Qingmin Liao
+  - Fei Gao+
+  - Yu Wang+
+  - Chao Yu+
+  date: '2026-01-01'
+  image: images/agilepe.png
+  link: https://arxiv.org/abs/2608.14135
+  title: 'AgilePE: Autonomous UAV Pursuit-Evasion via Self-Play Reinforcement Learning'
+  mark: ral2026
+  publisher: IEEE Robotics and Automation Letters (RA-L 2026)
+- authors:
   - Yixian Zhang
   - Huanming Zhang
   - Feng Gao
