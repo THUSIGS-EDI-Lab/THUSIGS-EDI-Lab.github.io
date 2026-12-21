@@ -1,4 +1,17 @@
 - authors:
+  - Boxiong Wang
+  - Hui Kang
+  - Geng Sun*
+  - Jiahui Li*
+  - Chao Yu
+  - Daxin Tian
+  date: '2027-01-01'
+  image: images/refinefly.png
+  link: https://arxiv.org/abs/2608.09467
+  title: 'RefineFly: Failure-Aware Post-Training for Aerial Vision-Language Navigation'
+  mark: iclr2027
+  publisher: International Conference on Learning Representations (ICLR 2027)
+- authors:
   - Zhuoran Zhu
   - Chunyang Zhu
   - Hao Lin
@@ -54,12 +67,12 @@
   - Yu Wang
   - Wenbo Ding*
   - Chao Yu*
-  date: '2026-07-01'
+  date: '2027-01-01'
   image: images/harnessvla.png
   link: https://arxiv.org/abs/2607.08448
   title: 'Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents'
-  mark: arxiv2026
-  publisher: arXiv preprint arXiv:2607.08448 (2026)
+  mark: iclr2027
+  publisher: International Conference on Learning Representations (ICLR 2027)
 - authors:
   - Xinye Yang
   - Zhiyuan Ma
@@ -95,12 +108,12 @@
   - Feng Gao
   - Xinlei Chen*
   - Chao Yu*
-  date: '2026-06-01'
+  date: '2027-01-01'
   image: images/steam.png
   link: https://arxiv.org/abs/2606.29834
   title: 'STEAM: Self-Supervised Temporal Ensemble Advantage Modeling for Real-World Robot Learning'
-  mark: arxiv2026
-  publisher: arXiv preprint arXiv:2606.29834 (2026)
+  mark: iclr2027
+  publisher: International Conference on Learning Representations (ICLR 2027)
 - authors:
   - Jialei Chen
   - Kai Wang
