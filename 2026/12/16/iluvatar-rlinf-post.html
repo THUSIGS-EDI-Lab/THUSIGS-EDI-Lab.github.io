@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-dark="false">
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <!--
+  put your analytics (e.g. Google Analytics) tracking code here
+-->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SFZ3SY2151"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-SFZ3SY2151');
+</script>
+  <!--
+  put your search engine verification (e.g. Google Search Console) tag here
+-->
+
+<meta name="msvalidate.01" content="72800B99BA25F3B0009154F1A5B5BC7B">
+<meta name="google-site-verification" content="3QwvtSnijNkBxDkHtEfZIU_4Pgm9e7gRnk3vpVym7uY">
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>天数智芯正式合入RLinf官方主线，打通具身智能跨平台协同训练流程 | Embodied Decision Intelligence Lab (EDI Lab)</title>
+
+<link rel="icon" href="/images/favicon.ico">
+
+<meta name="title" content="天数智芯正式合入RLinf官方主线，打通具身智能跨平台协同训练流程">
+<meta name="description" content="清华大学具身决策智能实验室. Toward scalable decision intelligence in the physical world">
+
+<meta property="og:title" content="天数智芯正式合入RLinf官方主线，打通具身智能跨平台协同训练流程">
+<meta property="og:site_title" content="Embodied Decision Intelligence Lab (EDI Lab)">
+<meta property="og:description" content="清华大学具身决策智能实验室. Toward scalable decision intelligence in the physical world">
+<meta property="og:url" content="https://tihayakousaka.github.io">
+<meta property="og:image" content="">
+<meta property="og:locale" content="en_US">
+
+<meta property="twitter:title" content="天数智芯正式合入RLinf官方主线，打通具身智能跨平台协同训练流程">
+<meta property="twitter:description" content="清华大学具身决策智能实验室. Toward scalable decision intelligence in the physical world">
+<meta property="twitter:url" content="https://tihayakousaka.github.io">
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:image" content="">
+
+
+  <meta property="og:type" content="website">
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "WebSite",
+    
+    "name": "天数智芯正式合入RLinf官方主线，打通具身智能跨平台协同训练流程",
+    "description": "清华大学具身决策智能实验室. Toward scalable decision intelligence in the physical world",
+    "headline": "天数智芯正式合入RLinf官方主线，打通具身智能跨平台协同训练流程",
+    "publisher": {
+      "@type": "Organization",
+      "logo": { "@type": "ImageObject", "url": "/images/favicon.ico" }
+    },
+    "url": "https://tihayakousaka.github.io"
+  }
+</script>
+
+<link rel="alternate" type="application/rss+xml" href="https://tihayakousaka.github.io/feed.xml">
+
+  <!-- Google Fonts -->
+<!-- automatically get url from fonts used in theme file -->
+
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+
+<!-- Font Awesome icons (load asynchronously due to size) -->
+
+<link href="https://use.fontawesome.com/releases/v6.5.0/css/all.css" rel="stylesheet" media="none" onload="this.removeAttribute('media'); this.onload = null;">
+<noscript>
+  <link href="https://use.fontawesome.com/releases/v6.5.0/css/all.css" rel="stylesheet">
+</noscript>
+
+  <!-- third party styles -->
+<!-- https://stylishthemes.github.io/Syntax-Themes/pygments/ -->
+<link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet">
+
+<!-- include all sass in styles folder -->
+
+
+  
+    <link href="/_styles/-theme.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/alert.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/all.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/anchor.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/background.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/body.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/bold.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/button.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/card.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/checkbox.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/citation.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/code.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/cols.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/dark-toggle.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/feature.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/figure.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/float.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/font.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/footer.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/form.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/grid.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/header.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/heading.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/highlight.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/icon.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/image.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/lightbox.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/link.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/list.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/main.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/paragraph.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/portrait.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/post-excerpt.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/post-info.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/post-nav.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/quote.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/rule.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/search-box.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/search-info.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/section.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/table.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/tags.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/textbox.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/tooltip.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/util.css" rel="stylesheet">
+  
+
+
+<!-- include all css in styles folder -->
+
+
+
+  <!-- third party scripts -->
+<script src="https://unpkg.com/@popperjs/core@2" defer></script>
+<script src="https://unpkg.com/tippy.js@6" defer></script>
+<script src="https://unpkg.com/mark.js@8" defer></script>
+
+<!-- include all js in scripts folder -->
+
+
+  <script src="/_scripts/anchors.js"></script>
+
+  <script src="/_scripts/dark-mode.js"></script>
+
+  <script src="/_scripts/fetch-tags.js"></script>
+
+  <script src="/_scripts/lightbox.js"></script>
+
+  <script src="/_scripts/search.js"></script>
+
+  <script src="/_scripts/site-search.js"></script>
+
+  <script src="/_scripts/table-wrap.js"></script>
+
+  <script src="/_scripts/tooltip.js"></script>
+
+
+</head>
+
+  <body>
+    
+
+
+
+
+
+
+<header class="background" style="--image: url('/images/school.jpg')" data-dark="true">
+  <a href="/" class="home">
+    
+      <span class="logo">
+        
+          <img src="/images/logo.png" alt="logo">
+        
+      </span>
+    
+    
+      <span class="title-text" data-tooltip="Home">
+        
+          <span class="title">Embodied Decision Intelligence Lab (EDI Lab)</span>
+        
+        
+          <span class="subtitle">清华大学具身决策智能实验室</span>
+        
+      </span>
+    
+  </a>
+
+  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+
+  <nav>
+    
+    
+      
+        <a href="/research/" data-tooltip="">
+          Publications
+        </a>
+      
+    
+      
+        <a href="/projects/" data-tooltip="">
+          Projects
+        </a>
+      
+    
+      
+        <a href="/team/" data-tooltip="">
+          Members
+        </a>
+      
+    
+      
+        <a href="/news/" data-tooltip="">
+          News
+        </a>
+      
+    
+      
+        <a href="/workshop/" data-tooltip="">
+          Hosted Workshop
+        </a>
+      
+    
+      
+        <a href="/course/" data-tooltip="">
+          Outreach
+        </a>
+      
+    
+      
+        <a href="/contact/" data-tooltip="">
+          Join Us
+        </a>
+      
+    
+  </nav>
+</header>
+
+    <main>
+      <!--
+  modify main content of page:
+  - add section breaks
+  - attach section properties
+  - filter out blank sections
+-->
+
+
+
+
+
+
+  
+  
+  
+
+  <section class="background" data-size="1">
+    <!--
+  background: ;
+  dark: ;
+  size: 1;
+-->
+
+
+<h1 class="center">天数智芯正式合入RLinf官方主线，打通具身智能跨平台协同训练流程</h1>
+
+<div class="post-info">
+  
+
+  
+  
+
+  
+    <span data-tooltip="Originally published on">
+      <i class="icon fa-regular fa-calendar"></i>
+      <span>December 16, 2026</span>
+    </span>
+  
+
+  <!-- 
+    <span data-tooltip="Last updated on">
+      <i class="icon fa-solid fa-clock-rotate-left"></i>
+      <span>December 21, 2026</span>
+    </span>
+   -->
+</div>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  background: ;
+  dark: ;
+  size: ;
+-->
+
+
+<p>日前，天数智芯完成对具身智能大规模强化学习框架 RLinf 的适配，相关代码正式合入 RLinf 官方主线。依托天数智算软件栈对 PyTorch 等主流框架的兼容能力及多卡通信能力，天数智芯实现与 RLinf 的深度协同，为高效仿真、训练与推理提供底层算力支撑，进一步拓展 RLinf 对国产通用 GPU 的原生支持。</p>
+
+<p>在此基础上，天数智芯 AI4Sci 团队完成了视觉语言动作模型 π0.5 的两阶段训练验证，在单台多卡服务器上连续完成 <strong>20,000 步监督微调</strong>，并以微调后的模型为起点，在两种硬件平台组成的跨机环境中完成 <strong>600 步强化学习后训练</strong>。</p>
+
+<p>此次验证为机器人研发团队引入国产算力提供了新选择：<strong>在保留既有仿真环境的同时，研发团队可将模型训练与推理交由天数智芯通用 GPU 承担。</strong></p>
+
+<h2 id="标准化后端接入rlinf主线不改上层模型与算法">标准化后端接入RLinf主线，不改上层模型与算法</h2>
+
+<p>RLinf 由清华大学、无问芯穹联合北京中关村学院等机构推出，将仿真、推理和强化学习训练纳入同一套框架。以本次验证中的“调整瓶子”任务为例，模型先在仿真环境中尝试动作，系统记录动作及反馈，再据此更新模型。三个环节持续交换数据，对设备调度与通信提出了要求。</p>
+
+<p>天数智芯通用 GPU 通过 RLinf 的标准化加速器接口，完成 GPU 识别、资源调度与多卡通信等环节的适配。安装选项、π0.5 微调配置及配套文档已随代码一同进入官方主线。开发者可在熟悉的 RLinf 框架内完成配置，后续迭代模型与算法时，也无需单独维护模型代码。</p>
+
+<h2 id="单机连续训练2万步三个关键收敛节点完全同步">单机连续训练2万步，三个关键收敛节点完全同步</h2>
+
+<p>为验证模型迁移后的训练表现，天数智芯 AI4Sci 团队采用相同的数据集、训练参数和随机种子，在天数智芯通用 GPU 和国际主流 GPU 平台上分别完成 π0.5 监督微调，逐一比对了全部 2 万步训练记录。</p>
+
+<p>天数智芯通用 GPU 在单机多卡环境下连续完成全部训练，全程无中断、无重启，训练损失从 0.177 降至 0.000246。第 401 步、第 591 步、第 1929 步，两组训练的损失值分别首次降至 0.01、0.005 和 0.001 以下，三个节点完全吻合。纵观 2 万步训练全过程，两条损失曲线的相关系数达到 0.99964。</p>
+
+<h2 id="仿真留在原平台国产gpu承担模型训练与推理">仿真留在原平台，国产GPU承担模型训练与推理</h2>
+
+<p>仿真环境中积累的场景、任务和评价规则，是反复验证模型能力的重要基础。引入新的训练算力同时能沿用过往积累，对机器人研发团队至关重要。</p>
+
+<p>在强化学习后训练阶段，天数智芯 AI4Sci 团队将微调后的 π0.5 模型部署在天数智芯通用 GPU 上，由其负责推理采样与策略更新，国际主流 GPU 则负责运行仿真环境。两款产品持续交换动作指令与环境反馈，协同完成了 600 步训练。</p>
+
+<p>在同一任务、相同算法配置下，跨平台方案的训练侧单回合成功率由前 100 步均值的 71.4% 提升至末 50 步均值的 89.6%，国际主流 GPU 单机对照方案同期由 69.5% 提升至 90.6%；按 600 步全程统计，两者均值分别为 84.6% 和 83.2%。</p>
+
+<h2 id="结语">结语</h2>
+
+<p>具身智能正在将大模型的能力从数字空间延伸到物理世界，大规模仿真与强化学习后训练需要可靠、开放的算力基础。天数智芯将持续携手无问芯穹，聚焦<strong>训练效率优化、多机规模验证、生态共建</strong>等合作，让训练流程能在国产 GPU 上长期稳定运行、实验结果可复现、软硬件生态可持续演进。</p>
+
+<p><em>具身智能训练与开源适配交流可联系天数智芯 AI4Sci 团队（<strong>AI4Sci@iluvatar.com</strong>）。</em></p>
+
+<p><a href="https://mp.weixin.qq.com/s/ctHlhWdTWPIozHRLB_Qy9g?clicktag=js_name&scene=1&clickpos=0&from_safari=1&click_id=51">查看详细报道</a></p>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  background: ;
+  dark: ;
+  size: ;
+-->
+
+
+<div class="post-nav">
+  <span>
+    
+      <i class="icon fa-solid fa-angle-left"></i> Previous post<br>
+      <a href="/2026/11/29/amd-ai-developer-day-post.html">
+        RLinf 参与 AMD AI 开发者日大中华区活动（香港）
+      </a>
+    
+  </span>
+  <span>
+    
+  </span>
+</div>
+  </section>
+
+
+    </main>
+    
+
+
+<footer class="background" style="--image: url('/images/school.jpg')" data-dark="true" data-size="wide">
+  <!--
+    <div>
+      Extra details like contact info or address
+    </div>
+  -->
+
+  <div>
+    
+    
+    
+    
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="mailto:yuchao@sz.tsinghua.edu.cn" data-tooltip="Email" data-style="bare" aria-label="Email">
+      <i class="icon fa-solid fa-envelope"></i>
+      
+    </a>
+  </div>
+
+
+    
+    
+    
+    
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://scholar.google.com/citations?user=BYoq_bwAAAAJ" data-tooltip="Google Scholar" data-style="bare" aria-label="Google Scholar">
+      <i class="icon fa-brands fa-google-scholar"></i>
+      
+    </a>
+  </div>
+
+
+    
+    
+    
+    
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://orcid.org/0000-0001-6975-0158" data-tooltip="ORCID" data-style="bare" aria-label="ORCID">
+      <i class="icon fa-brands fa-orcid"></i>
+      
+    </a>
+  </div>
+
+
+    
+  </div>
+
+  <div>
+    © 2026
+    Embodied Decision Intelligence Lab (EDI Lab)
+      |   深圳市南山区西丽大学城清华园区   |   Postcode: 518055
+  </div>
+
+  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
+</footer>
+
+  </body>
+</html>
